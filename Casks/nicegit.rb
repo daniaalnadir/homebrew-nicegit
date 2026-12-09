@@ -1,6 +1,6 @@
 cask "nicegit" do
-  version "2.9.1"
-  sha256 "83024769d493be169f3b86e09632a7579da53090eccd38099c97dcd0a9ca7fd2"
+  version "2.10.0"
+  sha256 "242a2514b979a156f478fa3fbcdc7bfc18f32bbb2ab311388ec4a3ef1f71cecb"
 
   url "https://github.com/daniaalnadir/NiceGit/releases/download/v#{version}/NiceGit-#{version}-macos-universal.dmg"
   name "NiceGit"
